@@ -73,7 +73,7 @@ This is a non-exhaustive, non-comprehensive and quite random list of R (and rela
 
 - [An R companion to Statistical Thinking for the 21st Century](https://statsthinking21.github.io/statsthinking21-R-site/) a free companion to the book An R companion to Statistical Thinking for the 21st Century 2020 by Russell A. Poldrack
 
-- [](https://nicolarighetti.github.io/Time-Series-Analysis-With-R/) This book provides a practical introduction to analyzing time series data using R. It guides the reader through: The characteristics and specificity of time series data; Using the free statistical software R to conduct time series analysis; Key univariate and multivariate techniques for analyzing time series. By the end of the book, readers will understand the unique aspects of time series data and be able to perform simple analyses in R using the methods presented here.
+- [Time Series Analysis With R](https://nicolarighetti.github.io/Time-Series-Analysis-With-R/) This book provides a practical introduction to analyzing time series data using R. It guides the reader through: The characteristics and specificity of time series data; Using the free statistical software R to conduct time series analysis; Key univariate and multivariate techniques for analyzing time series. By the end of the book, readers will understand the unique aspects of time series data and be able to perform simple analyses in R using the methods presented here.
 
 - [The R Language: An Engine for Bioinformatics and Data Science](https://doi.org/10.3390/life12050648) Giorgi et al. describe the history of the R language.
 
