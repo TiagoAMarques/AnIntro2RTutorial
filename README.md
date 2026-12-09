@@ -79,7 +79,7 @@ This is a non-exhaustive, non-comprehensive and quite random list of R (and rela
 
 - [Telling Stories with Data: With Applications in R](https://tellingstorieswithdata.com/) - a great book by @RohanAlexander [Rohan Alexander](https://rohanalexander.com/) about telling stories with data. Effective and reliable stories in a reproducible framework.
 
-- [A course on GAM's](https://noamross.github.io/gams-in-r-course/) by Noam Ross
+- [A course on GAM's](https://noamross.github.io/gams-in-r-course/) by Noam Ross. A great interactive resource. You are challenged to complete it. 
 
 - [Introduction to Linear, Generalized, and Mixed/Multilevel models with R](https://github.com/Pakillo/LM-GLM-GLMM-intro/blob/trees/README.md) by Francisco Rodriguez-Sanchez (the first couple of slides are fantastic introduction to modern statistical analysis in a unified GLM framework). Found about this via a [tweet](https://twitter.com/frod_san/status/1349321844483043335).
 
