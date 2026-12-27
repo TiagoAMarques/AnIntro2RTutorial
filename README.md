@@ -1,5 +1,7 @@
 # An Introduction to R Tutorial
 
+**[Open the tutorial website](https://tiagoamarques.github.io/AnIntro2RTutorial/)**
+
 This tutorial can be used by students to get working with [R](https://www.r-project.org/) using [RStudio](https://www.rstudio.com/). It is intended to be used by someone that has not used R before. 
 
 I use this material for both my `Ecologia Numérica` and my `Modelação Ecológica` at [FCUL](https://ciencias.ulisboa.pt/en) courses [^1].
