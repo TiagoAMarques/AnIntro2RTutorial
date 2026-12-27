@@ -15,4 +15,23 @@ a { color: #1a624a; }
 a:focus-visible { outline: 3px solid #936300; outline-offset: 3px; }
 img { max-width: 100%; height: auto; }
 footer { margin-block: 1.5rem !important; }
+
+/* Shared visual language with the Ecological Modelling Hub. */
+:root { --ink:#102a2a; --paper:#f5f8f3; --forest:#16624f; --dark:#0b4237; --moss:#aecb63; --line:#cbd9d2; }
+body { color:var(--ink); background:var(--paper); font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; }
+.site-header { border-bottom:1px solid var(--line); background:var(--paper); }
+.site-header .wrap { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.65rem 1rem; padding-block:.8rem; }
+.brand { display:flex; gap:.75rem; align-items:center; font-weight:800; text-decoration:none; }
+.brand-mark { display:grid; place-items:center; width:2.45rem; height:2.45rem; color:white; background:var(--forest); border-radius:50% 50% 50% 16%; }
+.site-header a { color:var(--dark); }
+.hero { background:radial-gradient(circle at 85% 20%,rgba(174,203,99,.29),transparent 36%),linear-gradient(135deg,#f8faf5,#edf4ec); color:var(--ink); border-bottom:1px solid var(--line); padding-block:clamp(2.75rem,7vw,5.5rem); }
+.hero h1 { letter-spacing:-.055em; }
+.hero p:not(.eyebrow) { color:#506765; font-size:1.15rem; }
+.eyebrow { color:var(--forest); text-transform:uppercase; font-size:.78rem; letter-spacing:.12em; }
+.actions a { border-radius:999px; background:white; border:1px solid var(--line); color:var(--dark); text-decoration:none; }
+.hero .actions a:first-child { background:var(--forest); color:white; border-color:var(--forest); }
+.actions a:hover { box-shadow:0 3px 12px rgba(16,42,42,.16); }
+.files, article, aside nav { border-color:var(--line); border-radius:18px; box-shadow:0 12px 35px rgba(16,42,42,.08); }
+.files h2, aside h2 { margin-top:0; }
+aside nav > ul { margin-bottom:0; }
 @media (max-width: 740px) { .layout { grid-template-columns: 1fr; } }
