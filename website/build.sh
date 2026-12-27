@@ -3,7 +3,8 @@ set -euo pipefail
 
 mkdir -p _site
 # Keep the resource list and instructions in the README as the single source.
-pandoc README.md --from=markdown --to=html5 --standalone \
+sed '/^\*\*\[Open the tutorial website\]/d' README.md |
+pandoc --from=markdown --to=html5 --standalone \
   --toc --toc-depth=2 --template=website/template.html \
   --metadata pagetitle="An Introduction to R Tutorial" \
   --output=_site/index.html
